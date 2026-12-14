@@ -5,7 +5,12 @@ hide:
 ---
 
 <!-- Hero Section -->
-<div class="hero-section has-bg-image" style="background-image: linear-gradient(135deg, rgba(26, 35, 126, 0.78), rgba(13, 17, 64, 0.85)), url('https://lh3.googleusercontent.com/d/1rJWr14RqDUtJf3XEbhgaO2cxZRkhXzP1'); background-size: cover; background-position: center; background-repeat: no-repeat;" markdown>
+<h1 style="color: #000000; text-shadow: 0 0 8px rgba(255, 255, 255, 0.95), 0 0 15px rgba(255, 255, 255, 0.9);">
+  Rig's WebPage
+</h1>
+<p style="color: #000000; font-weight: 600; text-shadow: 0 0 8px rgba(255, 255, 255, 0.95), 0 0 15px rgba(255, 255, 255, 0.9);">
+  Learning, exploring, and making ideas come alive - My Fab Academy Journey -
+</p>
   
   # Rig's WebPage
 
