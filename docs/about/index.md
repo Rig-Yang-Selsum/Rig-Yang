@@ -42,7 +42,9 @@ I am Rig Yang Selsum. I am currently studying in the eight grade. I am from Lhue
 ##  Education
 
 High School 
+
 Student
+
 Favourite Subject: Science, Technology, English, and Mathematics.
 
 
