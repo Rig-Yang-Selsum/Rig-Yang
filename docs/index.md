@@ -10,7 +10,7 @@ hide:
 
 # Rig's WebPage
 
-_A place to document my journey, learning, and projects._
+_Learning, exploring and making ideas come alive- My Fab Academy Journey._
 
 </div>
 
