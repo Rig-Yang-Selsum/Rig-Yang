@@ -25,14 +25,13 @@ title: About Me
 
 <div class="profile-info" markdown>
 
-## Your Name Here
+Rig Yang Selsum
 
 **Title / Role** — student
 
-> _"Add your favorite quote or personal tagline here."_
+> _"Carpe Diem;To seize the day."_
 
-A short paragraph about yourself. Describe who you are, what you're passionate about,
-and what drives you. Keep it personal and authentic — this is your space!
+I am Rig Yang Selsum. I am currently studying in the eight grade. I am from Lhuentse. I love writing stories and poems, I play a lot of sports, I love watching movies and sleeping. I also love listening to stories and listening to musics. I play alot of video games and I am extrovert with people I feel comfortable with.
 
 </div>
 
@@ -40,49 +39,40 @@ and what drives you. Keep it personal and authentic — this is your space!
 
 <hr class="section-divider">
 
-## 🎓 Education
+##  Education
 
-| Year | Degree / Grade | School |
-|------|-----------------|-------------|
-| 2024 – Present | B.Sc. in Your Major | Your University |
-| 2020 – 2024 | Higher Secondary | Your School/College |
+High School Student
+Favourite Subject: Science, Technology, English, and Mathematics.
 
-## 🛠️ Skills
+##  Skills
 
 <div markdown>
 
 <span class="skill-badge">Python</span>
-<span class="skill-badge">JavaScript</span>
-<span class="skill-badge">Arduino</span>
-<span class="skill-badge">MkDocs</span>
-<span class="skill-badge">Git & GitHub</span>
-<span class="skill-badge">3D Printing</span>
-<span class="skill-badge">CAD Design</span>
-<span class="skill-badge">Electronics</span>
+<span class="skill-badge">CodeMonkey</span>
+<span class="skill-badge">Critical Thinking</span>
+<span class="skill-badge">Creative Writing</span>
+<span class="skill-badge">Sports</span>
+<span class="skill-badge">Arts&Crafts</span>
+<span class="skill-badge">Poetry</span>
+<span class="skill-badge">Debate</span>
+<span class="skill-badge">Leadership</span>
 
-</div>
+##  Interests
 
-!!! tip "Customize Your Skills"
-
-    Replace the badges above with your own skills.  
-    Just copy-paste a `<span class="skill-badge">Your Skill</span>` line and change the text.
-
-<hr class="section-divider">
-
-## 🌟 Interests
-
-- 🔬 **Research Area 1** — Brief description of your interest
-- 🎨 **Creative Hobby** — Brief description
-- 🏃 **Sports / Activity** — Brief description
-- 📚 **Reading / Learning** — Brief description
+-  **Building new things** — Exploring and learning how to make my ideas come alive.
+-  **Writing** — Writing bunch of stories and poems expressing myself in words.
+-  **Sports / Activity** — Playing various sports and also trying out new ones.
+-  **Gaming** — I love playing video games and also learning how to build one.
+-  **Movies / shows** - Exploring myself in different genres of movies and learning life.
 
 <hr class="section-divider">
 
-## 📬 Contact
+##  Contact
 
 | Platform | Link |
 |----------|------|
-| :fontawesome-brands-github: GitHub | [yourusername](https://github.com/yourusername) |
-| :fontawesome-brands-linkedin: LinkedIn | [Your Name](https://linkedin.com/in/yourusername) |
-| :material-email: Email | [your.email@example.com](mailto:your.email@example.com) |
-| :material-web: Website | [yourwebsite.com](https://yourwebsite.com) |
+| :fontawesome-brands-github: GitHub | [Rig-Yang-Selsum](https://github.com/Rig-Yang-Selsum) |
+| :fontawesome-brands-linkedin: LinkedIn | [Rig Yang Selsum](https://linkedin.com/in/Rig Yang Selsum) |
+| :material-email: Email | [rig.yselsum2025@academy.bt](rig.yselsum2025@academy.bt) |
+| :material-web: Website | [Rig-Yang-Selsum.github.io/Rig-Yang](https://Rig-Yang-Selsum.github.io/Rig-Yang) |
