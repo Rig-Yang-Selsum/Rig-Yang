@@ -5,10 +5,9 @@ hide:
 ---
 
 <!-- Hero Section -->
-<div class="hero-section has-bg-image" style="background: linear-gradient(135deg, rgba(57,73,171,0.85), rgba(26,35,126,0.9)), url('https://drive.google.com/uc?export=view&id=1rJWr14RqDUtJf3XEbhgaO2cxZRkhXzP1') center/cover no-repeat;" markdown>
+<div class="hero-section has-bg-image" style="background: linear-gradient(135deg, rgba(57,73,171,0.85), rgba(26,35,126,0.9)), url('https://lh3.googleusercontent.com/d/1rJWr14RqDUtJf3XEbhgaO2cxZRkhXzP1') center/cover no-repeat;" markdown>
 
-
-# Rig's WebPage
+  # Rig's WebPage
 
 _Learning, exploring and making ideas come alive- My Fab Academy Journey._
 
