@@ -5,17 +5,13 @@ hide:
 ---
 
 <!-- Hero Section -->
-<h1 style="color: #000000; text-shadow: 0 0 8px rgba(255, 255, 255, 0.95), 0 0 15px rgba(255, 255, 255, 0.9);">
-  Rig's WebPage
-</h1>
-<p style="color: #000000; font-weight: 600; text-shadow: 0 0 8px rgba(255, 255, 255, 0.95), 0 0 15px rgba(255, 255, 255, 0.9);">
-  Learning, exploring, and making ideas come alive - My Fab Academy Journey -
-</p>
-  
-  # Rig's WebPage
-
-_Learning, exploring and making ideas come alive- My Fab Academy Journey._
-
+<div style="background-image: url('https://drive.google.com/thumbnail?id=1rJWr14RqDUtJf3XEbhgaO2cxZRkhXzP1&sz=w1600'); background-size: cover; background-position: center; padding: 4rem 2rem; text-align: center; border-radius: 8px;">
+  <h1 style="color: #000000; text-shadow: 0 0 8px rgba(255, 255, 255, 0.95), 0 0 15px rgba(255, 255, 255, 0.9);">
+    Rig's WebPage
+  </h1>
+  <p style="color: #000000; font-weight: 600; text-shadow: 0 0 8px rgba(255, 255, 255, 0.95), 0 0 15px rgba(255, 255, 255, 0.9);">
+    Learning, exploring, and making ideas come alive - My Fab Academy Journey -
+  </p>
 </div>
 
 ---
@@ -67,12 +63,3 @@ Explore my project portfolio with detailed documentation for each one.
 | **Documentation** | Notes and guides on various topics |
 | **Projects** | Detailed documentation for each project |
 
-!!! tip "For Students Using This Template"
-
-    This site is built with **MkDocs Material**.  
-    Everything is written in **Markdown** — just edit the `.md` files in the `docs/` folder!  
-    Check the [README](https://github.com/yourusername/yourrepo) for setup instructions.
-    if you want to test in your local machine, use this command: 
-    - pip install mkdocs-material
-    - mkdocs serve --livereload
-    - Open http://127.0.0.1:8000
