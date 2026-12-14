@@ -5,10 +5,10 @@ hide:
 ---
 
 <!-- Hero Section -->
-<div class="hero-section has-bg-image" style="background: linear-gradient(135deg, rgba(57,73,171,0.85), rgba(26,35,126,0.9)), url('<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/40178fc4-617c-4afd-b59a-86a5fbde4d10" /> ')center/cover no-repeat;" markdown>x
+<div class="hero-section has-bg-image" style="background: linear-gradient(135deg, rgba(57,73,171,0.85), rgba(26,35,126,0.9)), url('https://drive.google.com/uc?export=view&id=1rJWr14RqDUtJf3XEbhgaO2cxZRkhXzP1') center/cover no-repeat;" markdown>
 
 
-# 👋 Welcome to My Documentation Site
+# Rig's WebPage
 
 _A place to document my journey, learning, and projects._
 
