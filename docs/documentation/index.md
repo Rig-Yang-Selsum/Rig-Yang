@@ -23,6 +23,29 @@ A clear expectations and access plan draft for all user and core team member.
 </div>
 
 </div>
-:
+
+<div class="card-grid" markdown>
+
+<div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=11JF64u4UmLNtrHdB5WT41i1pH4-UBSXz&sz=w800');" markdown>
+
+### Project
+
+ReView
+
+[:octicons-arrow-right-24: Read More](expectation.md)
+
+</div>
+
+<div class="doc-card" style="background-image: url('YOUR_IMAGE.jpg');" markdown>
+
+### Your Card Title
+
+ReView is a portable device which you can take to your classes and take pictures of your notes using wifi, which you can later take it to your dorms and review without an external wifi connection. Make clear, clean, and beautiful notes with help of ReView.
+
+[:octicons-arrow-right-24: Read More](safety-rules.md)
+
+</div>
+
+</div>
 
 
