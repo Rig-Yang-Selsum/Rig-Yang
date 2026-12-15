@@ -19,7 +19,7 @@ title: About Me
         (e.g., https://drive.google.com/file/d/FILE_ID/view)
      4. Replace YOUR_FILE_ID below
      ──────────────────────────────────────────────────────── -->
-<img class="profile-photo" src="https://drive.google.com/thumbnail?id=1dxElTEAADLaigONd6u5NUP19BKNQgVBl&sz=w400" alt="Profile Photo">
+[<img class="profile-photo" src="https://drive.google.com/thumbnail?id=1dxElTEAADLaigONd6u5NUP19BKNQgVBl&sz=w400" alt="Profile Photo">](https://aesthetics-centre.github.io/anith_documentation/about/)
 
 
 <div class="profile-info" markdown>
