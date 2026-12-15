@@ -16,13 +16,13 @@ hide:
 
 ---
 
-## 🚀 Quick Navigation
+##  Quick Navigation
 
 <div class="card-grid" markdown>
 
 <div class="card" markdown>
 
-### 🧑‍💻 About Me
+###  About Me
 
 Learn more about who I am, my background, education, and skills.
 
@@ -32,7 +32,7 @@ Learn more about who I am, my background, education, and skills.
 
 <div class="card" markdown>
 
-### 📚 Documentation
+###  Documentation
 
 Browse my notes, guides, and learning materials organized by topic.
 
@@ -42,7 +42,7 @@ Browse my notes, guides, and learning materials organized by topic.
 
 <div class="card" markdown>
 
-### 🏗️ Projects
+###  Projects
 
 Explore my project portfolio with detailed documentation for each one.
 
