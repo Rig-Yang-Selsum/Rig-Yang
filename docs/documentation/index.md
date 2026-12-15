@@ -69,7 +69,7 @@ Copy this template to create new documentation pages quickly.
 
 </div>
 
-</div>
+</div>3
 
 ---
 
@@ -84,13 +84,14 @@ Copy this template to create new documentation pages quickly.
 
     3. **Add** your new page to `mkdocs.yml` under the `Documentation` section:
 
-        ```yaml
-        nav:
-          - Documentation:
-              - Overview: documentation/index.md
-              - Getting Started Guide: documentation/getting-started.md
-              - "📝 Blank Template": documentation/template.md
-              - My New Topic: documentation/my-new-topic.md    # ← add here
-        ```
+       - Documentation:
+    - Overview: documentation/index.md
+
+  - Projects:
+    - Overview: projects/index.md
+    - Getting Started Guide: projects/getting-started.md
+    - Softwares: projects/installation.md
+    - Github: projects/newfile.md
+    - RFID Counter: projects/RFIDCounter.md
 
     4. **Save** and run `mkdocs serve` to see your changes!
