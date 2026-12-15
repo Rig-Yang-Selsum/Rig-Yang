@@ -2,14 +2,14 @@
 title: Documentation
 ---
 
-# 📚 Documentation Overview
+# Documentation Overview
 
 Welcome to the documentation section! Here you'll find notes, guides, and reference
 materials organized by topic.
 
 <hr class="section-divider">
 
-## 📂 Available Documents
+##  Available Documents
 
 <!-- ============================================================
      INSTRUCTIONS: Each doc-card uses a background image.
@@ -22,7 +22,7 @@ materials organized by topic.
 
 <div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=1lJF64u4UmLNtrHdB5WT4IilpH4-UBSXz&sz=w800');" markdown>
 
-###  Expectations
+### Expectations
 
 A clear expectations and access plan draft for all user and core team member.
 
@@ -30,20 +30,14 @@ A clear expectations and access plan draft for all user and core team member.
 
 </div>
 
-
-
-<div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=1Lj5d11XVvTUJN1gPjvFBOS0ZFoCAJX6v&sz=w800');" markdown>
-
-###  Software Installation
+### RFIDCounter
 
 Mostly used software in Fab Lab
 
 [:octicons-arrow-right-24: Read Guide](installation.md)
 
+<div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=1Lj5d11XVvTUJN1gPjvFBOS0ZFoCAJX6v&sz=w800');" markdown>
 </div>
-
-
-<div class="doc-card" style="background-image: url('https://fabacademy.org/2025/labs/dgi/students/tsheyang-tshewang/images/week04/a_ide.jpg');" markdown>
 
 ### 📝 Blank Template
 
