@@ -150,8 +150,5 @@ nav:
 
   - Projects:
     - Overview: projects/index.md
-    - Getting Started Guide: projects/getting-started.md
-    - Softwares: projects/installation.md
-    - Github: projects/newfile.md
     - RFID Counter: projects/RFIDCounter.md
     
