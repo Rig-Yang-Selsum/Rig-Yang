@@ -22,19 +22,7 @@ A clear expectations and access plan draft for all user and core team member.
 
 </div>
 
-<div class="doc-card" style="background-image: url('20261215_095937.jpg');" markdown>
-
-### RFIDCounter
-
-Setup, testing, and hardware wiring documentation for the RFID Counter project.
-
-[:octicons-arrow-right-24: Read More](RFIDCounter.md)
-
 </div>
-
-</div>
-
-<hr class="section-divider">
 
 ## How to Add New Documents
 
