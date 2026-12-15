@@ -22,7 +22,7 @@ materials organized by topic.
 
 <div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=1lJF64u4UmLNtrHdB5WT4IilpH4-UBSXz&sz=w800');" markdown>
 
-### 🚀 Expectations
+###  Expectations
 
 A clear expectations and access plan draft for all user and core team member.
 
@@ -34,7 +34,7 @@ A clear expectations and access plan draft for all user and core team member.
 
 <div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=1Lj5d11XVvTUJN1gPjvFBOS0ZFoCAJX6v&sz=w800');" markdown>
 
-### 🚀 Software Installation
+###  Software Installation
 
 Mostly used software in Fab Lab
 
