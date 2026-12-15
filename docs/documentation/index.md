@@ -23,13 +23,6 @@ A clear expectations and access plan draft for all user and core team member.
 </div>
 
 </div>
-
-## How to Add New Documents
-
-### Adding a New Page
-
-1. Create a new `.md` file in the `docs/documentation/` folder (e.g., `my-new-topic.md`).
-2. Copy the content from `template.md` as a starting point.
-3. Add your new page to `mkdocs.yml` under the `Documentation` section:
+:
 
 
