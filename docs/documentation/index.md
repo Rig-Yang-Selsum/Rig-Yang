@@ -28,7 +28,7 @@ A clear expectations and access plan draft for all user and core team member.
 
 <div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=11JF64u4UmLNtrHdB5WT41i1pH4-UBSXz&sz=w800');" markdown>
 
-### Project
+### ReView
 
 ReView
 
