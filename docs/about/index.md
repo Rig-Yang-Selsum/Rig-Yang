@@ -19,7 +19,7 @@ title: About Me
         (e.g., https://drive.google.com/file/d/FILE_ID/view)
      4. Replace YOUR_FILE_ID below
      ──────────────────────────────────────────────────────── -->
-<img class="profile-photo" src="https://lh3.googleusercontent.com/d/1dxElTEAADLaigONd6u5NUP19BKNQgVBl" alt="Profile Photo">
+<img class="profile-photo" style="width: 200px; height: 260px; object-fit: cover; border-radius: 0px;" src="https://lh3.googleusercontent.com/d/1dxElTEAADLaigONd6u5NUP19BKNQgVBl" alt="Profile Photo">
 
 <div class="profile-info" markdown>
 
