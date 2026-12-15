@@ -36,7 +36,7 @@ ReView: A device you need!
 
 </div>
 
-<div class="doc-card" style="background-image: url('https://drive.google.com/file/d/1TCclbd5knUWSrkGFq0_cigfr1s7t0OYE/view?usp=sharing');" markdown>
+<div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=1TCclbd5knUWSrkGFq0_cigfr1s7t0OYE&sz=w800');" markdown>
 
 ### Your Card Title
 
