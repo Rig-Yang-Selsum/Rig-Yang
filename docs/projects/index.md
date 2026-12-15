@@ -19,19 +19,18 @@ covering objectives, implementation, and results.
 
 <div class="project-card-horizontal" markdown>
 
-
-<div class="project-card-image" style="background-image: url('https://drive.google.com/thumbnail?id=1lJF64u4UmLNtrHdB5WT4IilpH4-UBSXz&sz=w600');"></div>
+<div class="project-card-image" style="background-image: url('../documentation/20261215_095937.jpg');"></div>
 <div class="project-card-content" markdown>
 
-### 🔧 Project Template
+### RFIDCounter
 
-<span class="status-badge in-progress">Template</span>
+<span class="status-badge in-progress">Project 01</span>
 
-A starter template for documenting your project. Copy this to create new project entries.
+Setup, testing, and hardware wiring documentation for the RFID Counter project.
 
-**Tech Stack:** `Tool 1` · `Tool 2` · `Tool 3`
+**Tech Stack:** `Arduino / ESP32` · `RFID` · `Hardware Wiring`
 
-[:octicons-arrow-right-24: View Project Details](project-template.md)
+[:octicons-arrow-right-24: View Project Details](RFIDCounter.md)
 
 </div>
 </div>
