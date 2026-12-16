@@ -12,7 +12,7 @@ Welcome to the documentation section! Here you'll find notes, guides, and refere
 
 <div class="card-grid" markdown>
 
-<div class="doc-card" style="background-image: url('https://drive.google.com/thumbnail?id=11JF64u4UmLNtrHdB5WT41i1pH4-UBSXz&sz=w800');" markdown>
+<div class="doc-card" style="background-image: url('20261215_095937.jpg');" markdown>
 
 ### ReView
 
