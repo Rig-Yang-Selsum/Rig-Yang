@@ -37,8 +37,8 @@ Solution: I bring to you, ReView. This device is portable, allowing you to carry
 ![ReView Components](https://drive.google.com/thumbnail?id=1Pe_CwnanI9MtELvlr9m1HqfRGGrKVyCv&sz=w800)
 
 **Display Flex Ribbon Cable:** This flat, bendable cable easily folds inside the tight case to connect the screen to the board without bulky wires getting in the way.
-![ReView Components]((https://drive.google.com/thumbnail?id=1Pe_CwnanI9MtELvlr9m1HqfRGGrKVyCv&sz=w800))
+![Display Flex Ribbon Cable](https://drive.google.com/thumbnail?id=1Pe_CwnanI9MtELvlr9m1HqfRGGrKVyCv&sz=w800)
 
 **Addressable Single RGB LED:** Shows green when accessed and red when not.
-![ReView Components]([(https://drive.google.com/thumbnail?id=1Pe_CwnanI9MtELvlr9m1HqfRGGrKVyCv&sz=w800)](https://drive.google.com/file/d/1aZ-eWi0BX2I4-DMfYMr7JhiefA3Vahs8/view?usp=sharing))
+![Addressable Single RGB LED](https://drive.google.com/thumbnail?id=1aZ-eW10BX2I4-DMfYMr7JhiefA3Vahs8&sz=w800)
 
