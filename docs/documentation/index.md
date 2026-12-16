@@ -18,7 +18,7 @@ Welcome to the documentation section! Here you'll find notes, guides, and refere
 
 ReView is a portable device which you can take to your classes and take pictures of your notes using wifi, which you can later take it to your dorms and review without an external wifi connection. Make clear, clean, and beautiful notes with help of ReView.
 
-[:octicons-arrow-right-24: Read More](newfile.md)
+[:octicons-arrow-right-24: Read More](ReView.md)
 
 </div>
 
