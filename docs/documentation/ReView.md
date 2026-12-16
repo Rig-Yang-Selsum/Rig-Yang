@@ -37,7 +37,7 @@ Sketch of my interior design
 ![ESP32-CAM](https://drive.google.com/thumbnail?id=1Pe_CwnanI9MtELvlr9m1HqfRGGrKVyCv&sz=w800)
 
 **Display Flex Ribbon Cable:** This flat, bendable cable easily folds inside the tight case to connect the screen to the board without bulky wires getting in the way.
-![Display Flex Ribbon Cable]([https://google.com](https://drive.google.com/file/d/1XI67Xbqer0SPYZrmDYRDuEI6q1GtqAio/view?usp=sharing))
+![Display Flex Ribbon Cable](https://drive.google.com/file/d/1XI67Xbqer0SPYZrmDYRDuEI6q1GtqAio/view?usp=sharing)
 
 **Addressable Single RGB LED:** Shows green when accessed and red when not.
 ![Addressable Single RGB LED](https://drive.google.com/thumbnail?id=1aZ-eWi0BX2I4-DMfYMr7JhiefA3Vahs8&sz=w800)
