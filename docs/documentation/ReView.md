@@ -1,6 +1,6 @@
 # ReView
 
-# The Device You Need, It is a portable device designed to capture clear photos of classroom notes over Wi-Fi and let you review them offline later in your dorm without needing an external internet connection.
+# The Device You Need! It is a portable device designed to capture clear photos of classroom notes over Wi-Fi and let you review them offline later in your dorm without needing an external internet connection.
 
 ## 1. Problem & Concept Statement
 The Problem: In our school where digital devices are not allowed to be owned by students in dorm, it is really hard to write the notes which were not finished during classes. Even if you get your phone, taking photos of board notes on a phone is distracting, and relying on cloud apps makes offline studying difficult when dorm Wi-Fi is unreliable.
