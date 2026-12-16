@@ -25,4 +25,4 @@ Solution: I bring to you, ReView. This device is portable, allowing you to carry
 
 **Enclosure Aesthetics:** Custom 3D printed case with small designs giving aesthetic looks.
 
-![cutstudio](https://drive.google.com/thumbnail?id=1CreGABYdli0htwio-wFweRSMQkMJe35f&sz=w800)
+![ReView](https://drive.google.com/thumbnail?id=1x7aVkCxCE8mZ_0oF1U9b-m-IKjgjrxlS&sz=w800)
