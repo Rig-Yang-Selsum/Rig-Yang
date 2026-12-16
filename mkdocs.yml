@@ -8,12 +8,12 @@
 # ============================================================
 
 site_name: Rig-Yang Fab Academy          
-site_url: https://Rig-Yang-Selsum.github.io/yourrepo/ 
+site_url: https://rig-yang-selsum.github.io/Rig-Yang/
 site_description: A personal documentation site for showcasing work, learning, and projects.
-site_author: Your Name                    # ← Change to your name
+site_author: Rig Yang Selsum
 
-repo_url: https://github.com/yourusername/yourrepo  # ← Change to your GitHub repo URL
-repo_name: yourusername/yourrepo                    # ← Change to username/reponame
+repo_url: https://github.com/Rig-Yang-Selsum/Rig-Yang
+repo_name: Rig-Yang-Selsum/Rig-Yang                  # ← Change to username/reponame
 
 # ── Theme ────────────────────────────────────────────────────
 theme:
