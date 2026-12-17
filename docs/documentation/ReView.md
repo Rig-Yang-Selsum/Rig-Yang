@@ -41,3 +41,9 @@ Sketch of my interior design
 
 **Addressable Single RGB LED:** Shows green when accessed and red when not.
 ![Addressable Single RGB LED](https://drive.google.com/thumbnail?id=1aZ-eWi0BX2I4-DMfYMr7JhiefA3Vahs8&sz=w800)
+
+**Mini speaker & MEMS Mic Module:** This mini speaker and mic are very small and fits exactly in ReView. It is useful and helpful.
+![Mini Speaker & MEMS Mic Module](https://drive.google.com/thumbnail?id=1Vf9yDa3uMDq9NEpEMUiWcEOENPtBPaM1&sz=w800)
+
+**PTT Button(Push-To-Talk):** This helps users to access themselves to voice assisstant.
+![PTT Button (Push-To-Talk)](https://drive.google.com/thumbnail?id=1Vf9yDa3uMDq9NEpEMUiWcEOENPtBPaM1&sz=w800)
