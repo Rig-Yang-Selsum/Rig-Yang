@@ -37,7 +37,7 @@ Sketch of my interior design
 ![ESP32-CAM](https://drive.google.com/thumbnail?id=1Pe_CwnanI9MtELvlr9m1HqfRGGrKVyCv&sz=w800)
 
 **Display Flex Ribbon Cable:** This cable is flat and bendable. Its flexibility lets it fold and fit inside a tight case.
-![Display Flex Ribbon Cable](https://drive.google.com/thumbnail?id=1XI67Xbqer0SPYZrmDYRDuEI6q1GtqAio&sz=w800)
+![Display Flex Ribbon Cable](https://drive.google.com/thumbnail?id=17DxeLRf4P17WhsFqo0wK0AGro4xmSlp3&sz=w800)
 
 **Addressable Single RGB LED:** Shows green when accessed and red when not.
 ![Addressable Single RGB LED](https://drive.google.com/thumbnail?id=1aZ-eWi0BX2I4-DMfYMr7JhiefA3Vahs8&sz=w800)
